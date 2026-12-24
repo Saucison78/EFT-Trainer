@@ -1,6 +1,6 @@
 I've decided to create a project for sharing updated mods that people can freely download for 5.0. Unfortunately the SPT staff and mod 'developers' suffer from a god complex or elitist attitude, it's hilarious to see how narrow minded these people are when using simple stereotypes to describe their opinion of AI.
 
-It's never just black and white like with most things in life, sure, you can say A.I have been a disaster for artistic expression and integrity of online content, same goes for job positions and more, but it is my self formed opinion that it is a different matter entirely for development, we have seen different projects such as emulators, mods and even games spring up with the help of A.I coding, things that may still be possible to do without A.I coding, but haven't been done due to time constraints of a human being, this is where AI truly shines.
+It's never just black and white like with most things in life, sure, you can say AI have been a disaster for artistic expression and integrity of online content, same goes for job positions and more, but it is my self formed opinion that it is a different matter entirely for development, we have seen different projects such as emulators, mods and even games spring up with the help of AI, things that may still be possible to do without AI coding, but haven't been done due to time constraints of a human being, this is where AI truly shines.
 
 The quality of this content has less to do with AI and more to do with the person using it imo.
 
